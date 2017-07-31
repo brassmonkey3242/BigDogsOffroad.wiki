@@ -1,6 +1,6 @@
 ## DNS
-* bigdogsoffroad.com
-* www.bigdogsoffroad.com
+* http://bigdogsoffroad.com
+* http://www.bigdogsoffroad.com
 ## Public IP
 * 96.95.63.50
 ## Local IP
