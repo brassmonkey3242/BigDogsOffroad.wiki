@@ -1,7 +1,13 @@
-## DNS
+## DNS 
 * http://bigdogsoffroad.com
 * http://www.bigdogsoffroad.com
 ## Public IP
-* 96.95.63.50
-## Local IP
-* 10.1.10.203
+* 104.131.102.39
+---------------------------
+# Compaines
+* DNS Registrar: GoDaddy
+* DNS NameServers: Digital Ocean
+* Linux Server: Digital Ocean
+* E-Mail: TBD
+
+
