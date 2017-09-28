@@ -8,6 +8,7 @@
 * DNS Registrar: GoDaddy
 * DNS NameServers: Digital Ocean
 * Linux Server: Digital Ocean
+* SSL Certificate: CertBot/LetsEncrypt
 * E-Mail: TBD
 
 
